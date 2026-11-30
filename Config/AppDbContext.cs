@@ -7,6 +7,7 @@ namespace Login_Page.Config
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
         {
 
+
         }
     }
 }
